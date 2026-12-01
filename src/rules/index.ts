@@ -1,3 +1,5 @@
+import { eternalDecks } from './eternal-decks'
+
 export type RuleBlock =
   | { type: 'h2'; text: string }
   | { type: 'h3'; text: string }
@@ -21,6 +23,7 @@ export interface RuleGame {
  * 图片放在 public/rules/<id>/ 下，src 写 "/rules/<id>/xxx.webp"。
  */
 export const RULES: RuleGame[] = [
+  eternalDecks,
   {
     id: 'sample',
     name: '示例游戏（格式演示）',
