@@ -1,4 +1,4 @@
-import { Navigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useParams } from 'react-router-dom'
 import Page from '../components/Page'
 import { RULES, type RuleBlock } from '../rules'
 
@@ -47,6 +47,15 @@ export default function RuleDetail() {
         {rule.time && <span className="rounded-full bg-surface2 px-3 py-1">⏱ {rule.time}</span>}
       </div>
       <p className="text-muted">{rule.summary}</p>
+      {rule.links?.map((l) => (
+        <Link
+          key={l.to}
+          to={l.to}
+          className="mt-3 inline-block rounded-xl bg-brand px-4 py-2.5 font-bold text-white active:scale-95 transition-transform"
+        >
+          {l.label}
+        </Link>
+      ))}
       {rule.blocks.map((b, i) => (
         <Block key={i} b={b} />
       ))}
