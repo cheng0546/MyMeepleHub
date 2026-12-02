@@ -1,5 +1,6 @@
 import { eternalDecks } from './eternal-decks'
 import { explodingKittens } from './exploding-kittens'
+import { saboteur2 } from './saboteur2'
 
 export type RuleBlock =
   | { type: 'h2'; text: string }
@@ -27,6 +28,7 @@ export interface RuleGame {
 export const RULES: RuleGame[] = [
   eternalDecks,
   explodingKittens,
+  saboteur2,
   {
     id: 'sample',
     name: '示例游戏（格式演示）',
