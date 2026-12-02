@@ -6,6 +6,7 @@ import ScorePlay from './pages/ScorePlay'
 import ScoreResult from './pages/ScoreResult'
 import RulesList from './pages/RulesList'
 import RuleDetail from './pages/RuleDetail'
+import Recipes from './pages/Recipes'
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
       <Route path="/score/result" element={<ScoreResult />} />
       <Route path="/rules" element={<RulesList />} />
       <Route path="/rules/:id" element={<RuleDetail />} />
+      <Route path="/recipes" element={<Recipes />} />
       <Route path="*" element={<Home />} />
     </Routes>
   )
