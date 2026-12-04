@@ -1,5 +1,6 @@
 import { eternalDecks } from './eternal-decks'
 import { explodingKittens } from './exploding-kittens'
+import { ekCommunityRecipes } from './ek-community-recipes'
 import { saboteur2 } from './saboteur2'
 
 export type RuleBlock =
@@ -28,6 +29,7 @@ export interface RuleGame {
 export const RULES: RuleGame[] = [
   eternalDecks,
   explodingKittens,
+  ekCommunityRecipes,
   saboteur2,
   {
     id: 'sample',
