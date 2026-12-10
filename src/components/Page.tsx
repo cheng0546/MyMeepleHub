@@ -12,7 +12,7 @@ interface Props {
 export default function Page({ title, back, right, children, wide }: Props) {
   const nav = useNavigate()
   return (
-    <div className="h-full overflow-y-auto overscroll-contain">
+    <div className="h-full overflow-y-auto overflow-x-hidden overscroll-contain">
       <header className="sticky top-0 z-20 safe-top bg-bg/85 backdrop-blur border-b border-line">
         <div className="mx-auto flex h-14 max-w-5xl items-center gap-2 px-3">
           {back !== undefined ? (
@@ -31,7 +31,7 @@ export default function Page({ title, back, right, children, wide }: Props) {
         </div>
       </header>
       <main
-        className={`mx-auto px-4 pt-4 safe-bottom ${wide ? 'max-w-5xl' : 'max-w-2xl'}`}
+        className={`mx-auto break-words px-4 pt-4 safe-bottom ${wide ? 'max-w-5xl' : 'max-w-2xl'}`}
       >
         {children}
       </main>
